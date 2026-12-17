@@ -9,7 +9,7 @@ Quelle des Diagramms: [`docs/de/assets/puml/conceptual_model.puml`](https://gith
 Das Datenmodell beruht auf vier Prinzipien:
 
 1. **Trennung von Referenz- und Transaktionsdaten.** Referenzdaten beschreiben, *was* kontrolliert wird: Rechtsgrundlagen, Anforderungen und Kontrollpunkte. Sie ändern sich selten und gelten für viele Kontrollen. Transaktionsdaten beschreiben, *was bei einer Kontrolle festgestellt wurde*: die Kontrolle selbst, ihre Befunde, Mängel und Massnahmen.
-2. **Verweise statt Stammdaten.** Wie die heutigen Kontrolldaten ([Kontrolldaten heute](Kontext-Landwirtschaftliche-Kontrolldaten#kontrolldaten-heute)) enthält das Datenmodell keine Stammdaten von Betrieben, Personen und Organisationen. Es verweist über Identifikatoren auf die Stammdaten der zuständigen Systeme.
+2. **Verweise statt Stammdaten.** Wie die heutigen Kontrolldaten ([Weitergabe über agridata.ch](Kontext-Landwirtschaftliche-Kontrolldaten#weitergabe-über-agridatach)) enthält das Datenmodell keine Stammdaten von Betrieben, Personen und Organisationen. Es verweist über Identifikatoren auf die Stammdaten der zuständigen Systeme.
 3. **Rückverfolgbarkeit bis zur Rechtsgrundlage.** Jeder Kontrollpunkt prüft eine Anforderung, und jede Anforderung ist aus einer Textstelle eines Dokuments abgeleitet. So lässt sich zu jedem Befund nachvollziehen, auf welcher Rechtsgrundlage oder Richtlinie er beruht.
 4. **Befunde statt nur Mängel.** Eine Kontrolle hält für jeden geprüften Kontrollpunkt einen Befund fest, nicht nur für die festgestellten Mängel. Ein Mangel ist ein spezieller Fall eines Befunds. Damit wird sichtbar, welche Kontrollpunkte kontrolliert wurden und welche nicht.
 
@@ -24,7 +24,7 @@ Die Referenzdaten bilden die Kette von der Rechtsgrundlage bis zum Kontrollpunkt
 - **Anforderung.** Eine Anforderung ist aus einer Textstelle abgeleitet und beschreibt, was ein Betrieb erfüllen muss. Sie gilt für ein Programm.
 - **Programm.** Ein Programm ist zum Beispiel ein Direktzahlungsprogramm oder ein Label-Programm, für das ein Betrieb Anforderungen erfüllen muss.
 - **Kontrollpunkt.** Ein Kontrollpunkt prüft eine Anforderung. Er hat einen Identifikator, einen Namen und eine Beschreibung.
-- **Kontrollpunktekatalog.** Ein Kontrollpunktekatalog fasst Kontrollpunkte zusammen und wird von einer Organisation verantwortet, zum Beispiel vom BLW für ein bestimmtes Jahr. Kataloge können weitere Kataloge umfassen und bilden so die Gliederung der Kontrollpunkte ab ([Hierarchie der Kontrollpunkte](Kontext-Landwirtschaftliche-Kontrolldaten#hierarchie-und-entstehung-von-kontrollpunkten)).
+- **Kontrollpunktekatalog.** Ein Kontrollpunktekatalog fasst Kontrollpunkte zusammen und wird von einer Organisation verantwortet, zum Beispiel vom BLW für ein bestimmtes Jahr. Kataloge können weitere Kataloge umfassen und bilden so die Gliederung der Kontrollpunkte ab ([Hierarchie der Kontrollpunkte](Kontext-Landwirtschaftliche-Kontrolldaten#kontrollpunkte)).
 
 ### Transaktionsdaten
 
