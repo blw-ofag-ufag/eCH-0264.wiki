@@ -41,8 +41,8 @@ Die Anteile hängen davon ab, wie fein die Anforderungen im Projekt erfasst sind
 Drei Probleme erschweren es, Kontrollergebnisse dem richtigen Kontrollobjekt zuzuordnen:
 
 1. **Ort der Erfassung.** Die Ergebnisse sind auf der Betriebseinheit zu erfassen, auf der die Kontrolle stattfand, zum Beispiel auf der Produktionsstätte (Weisungen Acontrol, zu Ziff. 1.1). In der Praxis werden sie teilweise auf dem Kopfbetrieb erfasst.
-2. **Verschiedene Identifikatoren.** Acontrol akzeptiert die kantonale Betriebsnummer, die AGIS-Nummer, die TVD-Nummer, die BUR-Nummer oder die UID. Label-Organisationen identifizieren ihre Mitglieder teilweise über die TVD-Nummer, agridata.ch über UID und BUR-Nummer. Sind die Betriebe nicht korrekt erfasst, lassen sich die Nummern nicht eindeutig einander zuordnen.
-3. **TVD-Nummer nur für Tierhaltungen.** Jede Tierhaltung hat eine TVD-Nummer (Art. 15 IdTVD-V), Betriebe ohne Tiere haben keine.
+2. **Verschiedene Identifikatoren.** Acontrol akzeptiert die kantonale Betriebsnummer, die AGIS-Nummer, die TVD-Nummer, die BUR-Nummer oder die UID. Diese Nummern bezeichnen nicht dasselbe: Die UID identifiziert die rechtliche Einheit (Art. 3 UIDG), die BUR-Nummer die örtliche Einheit, die TVD-Nummer die Tierhaltung. Label-Organisationen identifizieren ihre Mitglieder teilweise über die TVD-Nummer, agridata.ch über UID und BUR-Nummer. Sind die Betriebe nicht korrekt erfasst, lassen sich die Nummern nicht eindeutig einander zuordnen.
+3. **TVD-Nummer nur für Tierhaltungen.** Jede Tierhaltung hat eine TVD-Nummer (Art. 15 IdTVD-V), Betriebe ohne Tiere haben keine. Seit der Erneuerung der TVD im Oktober 2026 entspricht jede TVD-Nummer einer BUR-Nummer; längerfristig soll die BUR-Nummer die TVD-Nummer ersetzen ([FAQ TVD](https://tvd-bdta.ch/support/bur-nummer/)).
 
 ## Zeitraum und Aktualität
 
@@ -65,4 +65,6 @@ Die meisten Ergebnisse sind deshalb schon vor der Plausibilisierung durch das BL
 - [Verordnung über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV), Art. 15](https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_15)
 - [Verordnung über Informationssysteme im Bereich der Landwirtschaft (ISLV), Art. 8 und 27](https://www.fedlex.admin.ch/eli/cc/2013/733/de)
 - [Verordnung über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V), Art. 15](https://www.fedlex.admin.ch/eli/cc/2021/751/de#art_15)
+- [Bundesgesetz über die Unternehmens-Identifikationsnummer (UIDG), Art. 3](https://www.fedlex.admin.ch/eli/cc/2010/705/de#art_3)
+- [TVD: Was ist die BUR-Nummer und warum wird sie angezeigt?](https://tvd-bdta.ch/support/bur-nummer/)
 - Rückmeldungen der Arbeitsgruppe zum Entwurf 1.0.0-2 und Sitzungen der Arbeitsgruppe 2026
