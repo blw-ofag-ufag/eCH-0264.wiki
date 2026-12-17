@@ -13,7 +13,7 @@
 
 ## Anwendungsfälle
 
-Die Anwendungsfälle dienen dazu, die Geschäftsobjekte für das Datenmodell zu ermitteln. Sie werden nicht in den Standard aufgenommen. Nicht alle genannten Geschäftsobjekte werden im Datenmodell verwendet. Weitere Anwendungsfälle: siehe Issue [#26](https://github.com/blw-ofag-ufag/eCH-0264/issues/26).
+Die Anwendungsfälle dienen dazu, die Geschäftsobjekte für das Datenmodell zu ermitteln. Sie werden nicht in den Standard aufgenommen. Nicht alle genannten Geschäftsobjekte werden im Datenmodell verwendet.
 
 | ID | Anwendungsfall | Akteure | Benötigte Geschäftsobjekte | Quelle |
 |:--|:--|:--|:--|:--|
@@ -37,6 +37,7 @@ Die Anwendungsfälle dienen dazu, die Geschäftsobjekte für das Datenmodell zu 
 | UC-18 | Kontrollorganisationen planen Kontrollen anhand aktueller Anmeldedaten für die Direktzahlungsprogramme. | Kontrollorganisationen, Kantone, BLW | Programmteilnahme, Kontrollpunkt, Kontrollumfang | Bio.Inspecta |
 | UC-19 | Private Kontrollorganisationen melden Mängel zu Anforderungen der Direktzahlungsprogramme an Acontrol oder die Kantone, damit Kürzungen geprüft werden können (offen, ob und wie das heute geschieht). | Label-Organisationen, Kontrollstellen, Kantone | Mangel, Kontrollpunkt, Massnahme | Kanton VS |
 | UC-20 | Acontrol setzt Kontrollpunkte von Programmen, für die ein Betrieb nicht angemeldet ist, anhand der AGIS-Anmeldedaten beim Import automatisch auf «nicht zutreffend». | BLW, Kantone | Kontrollpunkt, Programmteilnahme, Kontrollergebnis | Kanton VS |
+| UC-21 | Kontrolldaten fliessen direkt von Kanton zu Kanton, zum Beispiel damit ein Tierhalteverbot nicht umgangen werden kann, indem die betroffene Person in einen anderen Kanton umzieht. | Kantone (Veterinärämter) | Massnahme, Person, Kontrolle | Issue [#26](https://github.com/blw-ofag-ufag/eCH-0264/issues/26) |
 
 ## Bekannte Lücken
 
